@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at_chain_ts": 1796414664,
+  "generated_at_chain_ts": 1796416452,
   "pool": "0x684C429c009088b2Ed69410d8e974aec5b4fa7Af",
   "chain_id": 11155111
  },
@@ -66,17 +66,17 @@
    "provider": "thesportsdb",
    "fixture_id": 2480784,
    "start_ts": 1796405400,
-   "status_code": "OT",
-   "phase": "live",
+   "status_code": "AP",
+   "phase": "final",
    "home": "Dynamo Pardubice",
    "away": "Olomouc",
    "home_logo": "https://r2.thesportsdb.com/images/media/team/badge/dxzaz21630268959.png",
    "away_logo": "https://r2.thesportsdb.com/images/media/team/badge/oypucf1630268833.png",
-   "score_home": 3,
+   "score_home": 4,
    "score_away": 3,
    "shootout": null,
    "match_id": "0x449ee000f112c739fa31c88a2e3b7e0645b6d37960c3f565bb48b7525462f883",
-   "chain_status": "OPEN",
+   "chain_status": "CANCELLED",
    "betting_closes": 1796405400,
    "pool_home": "0",
    "pool_away": "0"
