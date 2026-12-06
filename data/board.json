@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at_chain_ts": 1796578452,
+  "generated_at_chain_ts": 1796580120,
   "pool": "0x684C429c009088b2Ed69410d8e974aec5b4fa7Af",
   "chain_id": 11155111
  },
@@ -47,17 +47,17 @@
    "provider": "thesportsdb",
    "fixture_id": 2480789,
    "start_ts": 1796569200,
-   "status_code": "BT",
-   "phase": "live",
+   "status_code": "AOT",
+   "phase": "final",
    "home": "Mladá Boleslav",
    "away": "Olomouc",
    "home_logo": "https://r2.thesportsdb.com/images/media/team/badge/30tpzi1630268998.png",
    "away_logo": "https://r2.thesportsdb.com/images/media/team/badge/oypucf1630268833.png",
-   "score_home": 1,
-   "score_away": 0,
+   "score_home": 4,
+   "score_away": 5,
    "shootout": null,
    "match_id": "0xa167a143ae7cea753adaac4a4d09c5858fb4893309361205ab4064eee6be3fe9",
-   "chain_status": "OPEN",
+   "chain_status": "CANCELLED",
    "betting_closes": 1796569200,
    "pool_home": "0",
    "pool_away": "0"
