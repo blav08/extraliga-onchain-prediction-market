@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at_chain_ts": 1796754708,
+  "generated_at_chain_ts": 1796756520,
   "pool": "0x684C429c009088b2Ed69410d8e974aec5b4fa7Af",
   "chain_id": 11155111
  },
@@ -28,14 +28,14 @@
    "provider": "thesportsdb",
    "fixture_id": 2480934,
    "start_ts": 1796745600,
-   "status_code": "FT",
-   "phase": "final",
+   "status_code": "BT",
+   "phase": "live",
    "home": "Energie Karlovy Vary",
    "away": "Vitkovice",
    "home_logo": "https://r2.thesportsdb.com/images/media/team/badge/2jzxjl1630268930.png",
    "away_logo": "https://r2.thesportsdb.com/images/media/team/badge/i49zns1630268287.png",
-   "score_home": 4,
-   "score_away": 1,
+   "score_home": 3,
+   "score_away": 0,
    "shootout": null,
    "match_id": "0x661ad35d9bbbd90983ed86f51eda877012c73cb5a4661e0f5f993acfa2625c3d",
    "chain_status": "CANCELLED",
