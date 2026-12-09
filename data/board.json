@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at_chain_ts": 1796835720,
+  "generated_at_chain_ts": 1796837508,
   "pool": "0x684C429c009088b2Ed69410d8e974aec5b4fa7Af",
   "chain_id": 11155111
  },
@@ -23,6 +23,25 @@
    "betting_closes": 1794587400,
    "pool_home": "25000000000000000000",
    "pool_away": "75000000000000000000"
+  },
+  {
+   "provider": "thesportsdb",
+   "fixture_id": 2480773,
+   "start_ts": 1797440400,
+   "status_code": "NS",
+   "phase": "scheduled",
+   "home": "Bílí Tygři Liberec",
+   "away": "Motor České Budějovice",
+   "home_logo": "https://r2.thesportsdb.com/images/media/team/badge/mo3fgn1782978468.png",
+   "away_logo": "https://r2.thesportsdb.com/images/media/team/badge/f8724n1630268254.png",
+   "score_home": null,
+   "score_away": null,
+   "shootout": null,
+   "match_id": "0x61112329cc616e18f642731aa180ebcc8bb9abe17103650b83d415af82b465e6",
+   "chain_status": "OPEN",
+   "betting_closes": 1797440400,
+   "pool_home": "0",
+   "pool_away": "0"
   }
  ]
 }
