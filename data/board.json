@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at_chain_ts": 1796922168,
+  "generated_at_chain_ts": 1796923920,
   "pool": "0x684C429c009088b2Ed69410d8e974aec5b4fa7Af",
   "chain_id": 11155111
  },
@@ -59,6 +59,25 @@
    "match_id": "0x4941df1adb42721a84fc8b2a9fe9a0bf473fc5a2302c63e47fb8297994404377",
    "chain_status": "OPEN",
    "betting_closes": 1797525000,
+   "pool_home": "0",
+   "pool_away": "0"
+  },
+  {
+   "provider": "thesportsdb",
+   "fixture_id": 2480800,
+   "start_ts": 1797526800,
+   "status_code": "NS",
+   "phase": "scheduled",
+   "home": "Energie Karlovy Vary",
+   "away": "Oceláři Třinec",
+   "home_logo": "https://r2.thesportsdb.com/images/media/team/badge/2jzxjl1630268930.png",
+   "away_logo": "https://r2.thesportsdb.com/images/media/team/badge/opiwnh1687415430.png",
+   "score_home": null,
+   "score_away": null,
+   "shootout": null,
+   "match_id": "0x9ce7e4583a48ad172973430e18d4ee8115518c159afb95bcfff63fa4dd145b6f",
+   "chain_status": "OPEN",
+   "betting_closes": 1797526800,
    "pool_home": "0",
    "pool_away": "0"
   }
