@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at_chain_ts": 1796920308,
+  "generated_at_chain_ts": 1796922168,
   "pool": "0x684C429c009088b2Ed69410d8e974aec5b4fa7Af",
   "chain_id": 11155111
  },
@@ -40,6 +40,25 @@
    "match_id": "0x61112329cc616e18f642731aa180ebcc8bb9abe17103650b83d415af82b465e6",
    "chain_status": "OPEN",
    "betting_closes": 1797440400,
+   "pool_home": "0",
+   "pool_away": "0"
+  },
+  {
+   "provider": "thesportsdb",
+   "fixture_id": 2480795,
+   "start_ts": 1797525000,
+   "status_code": "NS",
+   "phase": "scheduled",
+   "home": "Vitkovice",
+   "away": "Rytíři Kladno",
+   "home_logo": "https://r2.thesportsdb.com/images/media/team/badge/i49zns1630268287.png",
+   "away_logo": "https://r2.thesportsdb.com/images/media/team/badge/xr410j1630269043.png",
+   "score_home": null,
+   "score_away": null,
+   "shootout": null,
+   "match_id": "0x4941df1adb42721a84fc8b2a9fe9a0bf473fc5a2302c63e47fb8297994404377",
+   "chain_status": "OPEN",
+   "betting_closes": 1797525000,
    "pool_home": "0",
    "pool_away": "0"
   }
