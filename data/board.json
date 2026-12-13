@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at_chain_ts": 1797168840,
+  "generated_at_chain_ts": 1797170664,
   "pool": "0x684C429c009088b2Ed69410d8e974aec5b4fa7Af",
   "chain_id": 11155111
  },
@@ -135,6 +135,44 @@
    "match_id": "0x2524a7e4f99aaeb4544968dffa674f0bd7ea3ad094c0ded460786a6e3628a9c4",
    "chain_status": "OPEN",
    "betting_closes": 1797613200,
+   "pool_home": "0",
+   "pool_away": "0"
+  },
+  {
+   "provider": "thesportsdb",
+   "fixture_id": 2480802,
+   "start_ts": 1797775200,
+   "status_code": "NS",
+   "phase": "scheduled",
+   "home": "Oceláři Třinec",
+   "away": "Kometa Brno",
+   "home_logo": "https://r2.thesportsdb.com/images/media/team/badge/opiwnh1687415430.png",
+   "away_logo": "https://r2.thesportsdb.com/images/media/team/badge/4jwbob1630268900.png",
+   "score_home": null,
+   "score_away": null,
+   "shootout": null,
+   "match_id": "0x55b59cf61c60a734af50afa54790d5a6fd8a55ff79e819c3d1a84af2abc19fe2",
+   "chain_status": "OPEN",
+   "betting_closes": 1797775200,
+   "pool_home": "0",
+   "pool_away": "0"
+  },
+  {
+   "provider": "thesportsdb",
+   "fixture_id": 2480803,
+   "start_ts": 1797775200,
+   "status_code": "NS",
+   "phase": "scheduled",
+   "home": "Litvinov",
+   "away": "Dynamo Pardubice",
+   "home_logo": "https://r2.thesportsdb.com/images/media/team/badge/ptf67p1630268389.png",
+   "away_logo": "https://r2.thesportsdb.com/images/media/team/badge/dxzaz21630268959.png",
+   "score_home": null,
+   "score_away": null,
+   "shootout": null,
+   "match_id": "0x7b712290ad0aa45150b9a30e6f50fc2533e779bb9c98afa0c45aea13cb87c702",
+   "chain_status": "OPEN",
+   "betting_closes": 1797775200,
    "pool_home": "0",
    "pool_away": "0"
   }
