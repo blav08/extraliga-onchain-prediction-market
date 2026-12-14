@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at_chain_ts": 1797262464,
+  "generated_at_chain_ts": 1797264288,
   "pool": "0x684C429c009088b2Ed69410d8e974aec5b4fa7Af",
   "chain_id": 11155111
  },
@@ -173,6 +173,25 @@
    "match_id": "0x955460be3e169c0592775c42ca7f46f9d6d62c80ac9e732ff0f1558c97def17f",
    "chain_status": "OPEN",
    "betting_closes": 1797778800,
+   "pool_home": "0",
+   "pool_away": "0"
+  },
+  {
+   "provider": "thesportsdb",
+   "fixture_id": 2480810,
+   "start_ts": 1797868800,
+   "status_code": "NS",
+   "phase": "scheduled",
+   "home": "Oceláři Třinec",
+   "away": "Plzen",
+   "home_logo": "https://r2.thesportsdb.com/images/media/team/badge/opiwnh1687415430.png",
+   "away_logo": "https://r2.thesportsdb.com/images/media/team/badge/5tawzs1782981979.png",
+   "score_home": null,
+   "score_away": null,
+   "shootout": null,
+   "match_id": "0xbfe5b4697c33614ccf3ea7aaa4002fc4d4d12f6e0ae5255ed75e62b3eb8430cc",
+   "chain_status": "OPEN",
+   "betting_closes": 1797868800,
    "pool_home": "0",
    "pool_away": "0"
   }
