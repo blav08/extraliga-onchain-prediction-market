@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at_chain_ts": 1797617076,
+  "generated_at_chain_ts": 1797618864,
   "pool": "0x684C429c009088b2Ed69410d8e974aec5b4fa7Af",
   "chain_id": 11155111
  },
@@ -47,14 +47,14 @@
    "provider": "thesportsdb",
    "fixture_id": 2480798,
    "start_ts": 1797613200,
-   "status_code": "NS",
-   "phase": "scheduled",
+   "status_code": "P2",
+   "phase": "live",
    "home": "Kometa Brno",
    "away": "Litvinov",
    "home_logo": "https://r2.thesportsdb.com/images/media/team/badge/4jwbob1630268900.png",
    "away_logo": "https://r2.thesportsdb.com/images/media/team/badge/ptf67p1630268389.png",
-   "score_home": null,
-   "score_away": null,
+   "score_home": 1,
+   "score_away": 1,
    "shootout": null,
    "match_id": "0x2524a7e4f99aaeb4544968dffa674f0bd7ea3ad094c0ded460786a6e3628a9c4",
    "chain_status": "OPEN",
