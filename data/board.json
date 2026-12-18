@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at_chain_ts": 1797620688,
+  "generated_at_chain_ts": 1797622488,
   "pool": "0x684C429c009088b2Ed69410d8e974aec5b4fa7Af",
   "chain_id": 11155111
  },
@@ -9,17 +9,17 @@
    "provider": "thesportsdb",
    "fixture_id": 2480796,
    "start_ts": 1797611400,
-   "status_code": "BT",
-   "phase": "live",
+   "status_code": "AOT",
+   "phase": "final",
    "home": "Motor České Budějovice",
    "away": "Mladá Boleslav",
    "home_logo": "https://r2.thesportsdb.com/images/media/team/badge/f8724n1630268254.png",
    "away_logo": "https://r2.thesportsdb.com/images/media/team/badge/30tpzi1630268998.png",
-   "score_home": 1,
-   "score_away": 1,
+   "score_home": 3,
+   "score_away": 2,
    "shootout": null,
    "match_id": "0x132841b7c572fd40368fd52d2039eb8fa3b46e9fd8248999db73600d87967c17",
-   "chain_status": "OPEN",
+   "chain_status": "CANCELLED",
    "betting_closes": 1797611400,
    "pool_home": "0",
    "pool_away": "0"
