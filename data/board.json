@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at_chain_ts": 1797786276,
+  "generated_at_chain_ts": 1797788052,
   "pool": "0x684C429c009088b2Ed69410d8e974aec5b4fa7Af",
   "chain_id": 11155111
  },
@@ -47,17 +47,17 @@
    "provider": "thesportsdb",
    "fixture_id": 2480804,
    "start_ts": 1797778800,
-   "status_code": "NS",
-   "phase": "scheduled",
+   "status_code": "FT",
+   "phase": "final",
    "home": "Mladá Boleslav",
    "away": "Energie Karlovy Vary",
    "home_logo": "https://r2.thesportsdb.com/images/media/team/badge/30tpzi1630268998.png",
    "away_logo": "https://r2.thesportsdb.com/images/media/team/badge/2jzxjl1630268930.png",
-   "score_home": null,
-   "score_away": null,
+   "score_home": 1,
+   "score_away": 4,
    "shootout": null,
    "match_id": "0x955460be3e169c0592775c42ca7f46f9d6d62c80ac9e732ff0f1558c97def17f",
-   "chain_status": "OPEN",
+   "chain_status": "CANCELLED",
    "betting_closes": 1797778800,
    "pool_home": "0",
    "pool_away": "0"
