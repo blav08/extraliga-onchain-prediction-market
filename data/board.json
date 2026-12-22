@@ -1,29 +1,10 @@
 {
  "meta": {
-  "generated_at_chain_ts": 1797895896,
+  "generated_at_chain_ts": 1797897720,
   "pool": "0x684C429c009088b2Ed69410d8e974aec5b4fa7Af",
   "chain_id": 11155111
  },
  "matches": [
-  {
-   "provider": "thesportsdb",
-   "fixture_id": 2480810,
-   "start_ts": 1797868800,
-   "status_code": "FT",
-   "phase": "final",
-   "home": "Oceláři Třinec",
-   "away": "Plzen",
-   "home_logo": "https://r2.thesportsdb.com/images/media/team/badge/opiwnh1687415430.png",
-   "away_logo": "https://r2.thesportsdb.com/images/media/team/badge/5tawzs1782981979.png",
-   "score_home": 5,
-   "score_away": 2,
-   "shootout": null,
-   "match_id": "0xbfe5b4697c33614ccf3ea7aaa4002fc4d4d12f6e0ae5255ed75e62b3eb8430cc",
-   "chain_status": "CANCELLED",
-   "betting_closes": 1797868800,
-   "pool_home": "0",
-   "pool_away": "0"
-  },
   {
    "provider": "thesportsdb",
    "fixture_id": 2480809,
