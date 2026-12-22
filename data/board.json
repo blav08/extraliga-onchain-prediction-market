@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at_chain_ts": 1797913896,
+  "generated_at_chain_ts": 1797915744,
   "pool": "0x684C429c009088b2Ed69410d8e974aec5b4fa7Af",
   "chain_id": 11155111
  },
@@ -9,7 +9,7 @@
    "provider": "thesportsdb",
    "fixture_id": 2480809,
    "start_ts": 1797957000,
-   "status_code": "CANC",
+   "status_code": "NS",
    "phase": "void",
    "home": "Motor České Budějovice",
    "away": "Olomouc",
@@ -28,7 +28,7 @@
    "provider": "thesportsdb",
    "fixture_id": 2480811,
    "start_ts": 1797957000,
-   "status_code": "CANC",
+   "status_code": "NS",
    "phase": "void",
    "home": "Vitkovice",
    "away": "Litvinov",
@@ -47,7 +47,7 @@
    "provider": "thesportsdb",
    "fixture_id": 2480812,
    "start_ts": 1797958800,
-   "status_code": "CANC",
+   "status_code": "NS",
    "phase": "void",
    "home": "Kometa Brno",
    "away": "Mountfield HK",
