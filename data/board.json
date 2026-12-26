@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at_chain_ts": 1798257744,
+  "generated_at_chain_ts": 1798259652,
   "pool": "0x684C429c009088b2Ed69410d8e974aec5b4fa7Af",
   "chain_id": 11155111
  },
@@ -9,7 +9,7 @@
    "provider": "thesportsdb",
    "fixture_id": 2480816,
    "start_ts": 1798297200,
-   "status_code": "CANC",
+   "status_code": "NS",
    "phase": "void",
    "home": "Litvinov",
    "away": "Sparta Prague",
@@ -28,7 +28,7 @@
    "provider": "thesportsdb",
    "fixture_id": 2480817,
    "start_ts": 1798297200,
-   "status_code": "CANC",
+   "status_code": "NS",
    "phase": "void",
    "home": "Mountfield HK",
    "away": "Bílí Tygři Liberec",
@@ -47,7 +47,7 @@
    "provider": "thesportsdb",
    "fixture_id": 2480818,
    "start_ts": 1798297200,
-   "status_code": "CANC",
+   "status_code": "NS",
    "phase": "void",
    "home": "Mladá Boleslav",
    "away": "Dynamo Pardubice",
